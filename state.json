@@ -1,5 +1,5 @@
 {
-  "last_commit_sha": "c8b18429883a33be175dcb9a6187b5697db9d0dc",
+  "last_commit_sha": "fb067bad040bf6c7574d44b514d8374939329345",
   "schedule": {
     "ПОНЕДЕЛЬНИК": {
       "date": "30.11.2026",
@@ -52,5 +52,5 @@
   },
   "pinned_day": "ПЯТНИЦА",
   "pinned_message_id": 311,
-  "pinned_text_hash": "c8a98a19f7da0f79eac167db6b7dc973"
+  "pinned_text_hash": "94dfa984f9b65cc2bee019eab41e8755"
 }
