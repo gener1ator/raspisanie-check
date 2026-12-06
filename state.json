@@ -1,5 +1,5 @@
 {
-  "last_commit_sha": "67c51a94c30cc91b845471ef77b79b1bf70808be",
+  "last_commit_sha": "8aebaba698f0b35d601c7b64c063bd369a5164d5",
   "schedule": {
     "ПОНЕДЕЛЬНИК": {
       "date": "07.12.2026",
@@ -34,7 +34,10 @@
     },
     "ПЯТНИЦА": {
       "date": "11.12.2026",
-      "pairs": {}
+      "pairs": {
+        "1 пара": "Математика/227",
+        "2 пара": "Физика/227"
+      }
     },
     "СУББОТА": {
       "date": "12.12.2026",
@@ -43,5 +46,5 @@
   },
   "pinned_day": "ПОНЕДЕЛЬНИК",
   "pinned_message_id": 317,
-  "pinned_text_hash": "f14655b8a1d9354b4d8dc31b0ec8a568"
+  "pinned_text_hash": "6b58f253908b7511a0e60c74980f09ea"
 }
