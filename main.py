@@ -22,7 +22,7 @@ TG_CHAT_ID = os.getenv("TG_CHAT_ID", "").strip()
 GITHUB_TOKEN = os.getenv("GITHUB_TOKEN", "").strip()
 
 # Часовой пояс (по умолчанию UTC+3, Москва). Безопасно обрабатывает пустой секрет.
-TIMEZONE_OFFSET = int(os.getenv("TIMEZONE_OFFSET") or "3")
+TIMEZONE_OFFSET = int(os.getenv("TIMEZONE_OFFSET") or "5")
 
 # Сетка звонков
 BELL_SCHEDULE = {
