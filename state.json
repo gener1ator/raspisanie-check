@@ -1,16 +1,13 @@
 {
-  "last_commit_sha": "a8ec32c4a740c6acf575386f96e5e84c08c0be50",
+  "last_commit_sha": "616de9017289ff90f25f88727c40f1715558f8ef",
   "pinned_date": "23.12.2026",
   "pinned_day": "СРЕДА",
   "pinned_message_id": 366,
   "pinned_text_hash": "6f9fc7f3dd2b51a3df6d711e549b2ac6",
   "schedule": {
     "ВТОРНИК": {
-      "date": "22.12.2026",
-      "pairs": {
-        "2 пара": "Физика/227",
-        "3 пара": "Физика/227"
-      }
+      "date": "29.12.2026",
+      "pairs": {}
     },
     "ПОНЕДЕЛЬНИК": {
       "date": "28.12.2026",
