@@ -1,9 +1,9 @@
 {
-  "last_commit_sha": "870548e81fbabf4932e586557e94c2ad972e0657",
-  "pinned_date": "02.01.2026",
-  "pinned_day": "СУББОТА",
-  "pinned_message_id": 378,
-  "pinned_text_hash": "71f629f8e279c383cd21e8817c93bfb6",
+  "last_commit_sha": "d819acff9b2928b6237432b28a00a086986fb23c",
+  "pinned_date": "28.12.2026",
+  "pinned_day": "ПОНЕДЕЛЬНИК",
+  "pinned_message_id": 381,
+  "pinned_text_hash": "00adffaf753399972ba977e0a8a86d5d",
   "schedule": {
     "ВТОРНИК": {
       "date": "29.12.2026",
@@ -26,10 +26,7 @@
     },
     "СУББОТА": {
       "date": "02.01.2026",
-      "pairs": {
-        "2 пара": "География/201",
-        "3 пара": "Литература/404"
-      }
+      "pairs": {}
     },
     "ЧЕТВЕРГ": {
       "date": "31.12.2026",
